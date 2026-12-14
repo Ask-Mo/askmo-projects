@@ -7,7 +7,7 @@
 
 ## 14 December 2026 — New branding and practical AI education | الهوية الجديدة والتعليم العملي للذكاء الاصطناعي
 
-![Ask Mo signature wordmark](https://maboshanab.wordpress.com/wp-content/uploads/2026/12/ask-mo-signature-blue.png)
+![Ask Mo signature wordmark](https://raw.githubusercontent.com/Ask-Mo/.github/main/assets/ask-mo-alfa-blue.svg)
 
 If you don't know, Ask Mo!
 
