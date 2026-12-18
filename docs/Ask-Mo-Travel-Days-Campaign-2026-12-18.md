@@ -14,6 +14,7 @@
 | Bluesky reply linking to the Short | https://bsky.app/profile/askmo.im/post/3n4x2yogt3k2m |
 | LinkedIn native video | https://www.linkedin.com/feed/update/urn:li:activity:7539667207803310080/ |
 | LinkedIn YouTube announcement | https://www.linkedin.com/feed/update/urn:li:share:7539675290046849024/ |
+| Arabic founder post | https://aboshanabmena.wordpress.com/2026/12/18/ask-mo-travel-days-founder-note/ |
 | Ask Mo WordPress guide | https://maboshanab.wordpress.com/2026/12/17/how-many-travel-days-are-there-from-10-to-12-march/ |
 | DEV article | https://dev.to/askmo/counting-travel-days-without-an-off-by-one-error-hsb-ym-lsfr-59j |
 | Hugging Face discussion containing the update | https://huggingface.co/spaces/askmo/README/discussions/1 |
